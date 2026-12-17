@@ -7,18 +7,18 @@
     "Joey Grable <joey@getcommunity.com> (https://joeygrable.com)"
   ],
   "dependencies": {
-    "tailwindcss": "^4.3.3"
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.14",
-    "@solidjs/vite-plugin": "^3.0.0-next.46",
-    "@solidjs/web": "^2.0.0-rc.10",
-    "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^26.6.3",
-    "solid-js": "^2.0.0-rc.10",
-    "tsdown": "^0.23.0",
+    "@biomejs/biome": "^2.6.11",
+    "@solidjs/vite-plugin": "^3.0.1",
+    "@solidjs/web": "^2.0.5",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "solid-js": "^2.0.5",
+    "tsdown": "^0.23.10",
     "typescript": "^6.0.3",
-    "vite": "^8.3.1"
+    "vite": "^8.4.4"
   },
   "exports": {
     "./*": {

@@ -34,7 +34,7 @@ jobs:
         run: |
           pnpm install --frozen-lockfile
           pnpm run build
-      
+
       - name: Configure Git
         run: |
           git config user.name "github-actions[bot]"
