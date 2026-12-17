@@ -1,7 +1,7 @@
 {
   "name": "@getcommunity/client-styleguides",
   "description": "A collection of reusable styles for GetCommunity client projects.",
-  "version": "0.0.46-next.2",
+  "version": "0.0.46",
   "author": "@GetCommunity <ryan@getcommunity.com> (https://github.com/GetCommunity)",
   "contributors": [
     "Joey Grable <joey@getcommunity.com> (https://joeygrable.com)"
@@ -10,11 +10,12 @@
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
     "@solidjs/vite-plugin": "^3.0.1",
     "@solidjs/web": "^2.0.5",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "solid-js": "^2.0.5",
     "tsdown": "^0.23.10",
     "typescript": "^6.0.3",
@@ -51,12 +52,12 @@
     "clean": "rm -rf .turbo node_modules dist",
     "dev:preview": "vite serve dev",
     "dev:watch": "tsdown --watch",
-    "format": "biome format --write .",
-    "format:check": "biome format .",
-    "lint": "biome lint .",
-    "lint:fix": "biome lint --write .",
-    "check": "biome check .",
-    "check:write": "biome check --write .",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "check": "oxfmt --check && oxlint",
+    "check:write": "oxfmt && oxlint --fix",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "sideEffects": false,

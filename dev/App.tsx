@@ -1,4 +1,5 @@
 import type { Component } from "solid-js"
+// oxlint-disable-next-line no-unassigned-import
 import "./index.css"
 
 const App: Component = () => {

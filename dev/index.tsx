@@ -1,6 +1,6 @@
 /* @refresh reload */
 import { render } from "@solidjs/web"
-
+// oxlint-disable-next-line no-unassigned-import
 import "./index.css"
 import App from "./App"
 
